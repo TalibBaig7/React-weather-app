@@ -1,0 +1,78 @@
+.info-box {
+  background: linear-gradient(to right, #ffecd2, #fcb69f);
+  padding: 30px;
+  border-radius: 15px;
+  margin: 20px auto;
+  width: 95%;
+  max-width: 600px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+  animation: fadeIn 1s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.info-box h3 {
+  font-family: "Poppins", sans-serif;
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #444;
+}
+
+.MuiCard-root {
+  border-radius: 16px !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15) !important;
+  transition: transform 0.3s ease;
+}
+
+.MuiCard-root:hover {
+  transform: scale(1.03);
+}
+
+.weather-icon {
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.8;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 0.8;
+  }
+}
+.info-box {
+  background: linear-gradient(
+    to right,
+    #fbd3e9,
+    #fceabb
+  ); /* already styled gradient */
+  padding: 40px 20px;
+  border-radius: 20px;
+  margin: 30px auto;
+  width: 90%;
+  max-width: 800px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+.info-box .MuiCard-root {
+  margin: 0 auto; /* ✅ Center the card horizontally */
+  max-width: 400px;
+  border-radius: 16px !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15) !important;
+}

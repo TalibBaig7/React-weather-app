@@ -1,0 +1,47 @@
+.search-box {
+  background: linear-gradient(to right, #fbc2eb, #a6c1ee);
+  padding: 20px;
+  border-radius: 10px;
+  margin: 20px auto;
+  width: 90%;
+  max-width: 500px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease;
+}
+
+.search-box:hover {
+  transform: translateY(-3px);
+}
+
+.search-box h3 {
+  font-family: "Segoe UI", sans-serif;
+  font-weight: 600;
+  color: #333;
+}
+
+button {
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background-color: #1565c0;
+  transform: scale(1.05);
+}
+.search-box input {
+  width: 80%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+}
+input {
+  background-color: linear-gradient(to right, #fbc2eb, #a6c1ee);
+  color: black !important;
+}
+
+/* Fix for Chrome autofill styles */
+input:-webkit-autofill {
+ 
+  -webkit-text-fill-color: black !important;
+  transition: background-color 5000s ease-in-out 0s;
+}
